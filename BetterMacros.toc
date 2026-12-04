@@ -1,0 +1,20 @@
+## Interface: 120107, 120105
+## Title: |cffffd100Better|r Macros
+## Notes: A smarter replacement for the Blizzard macro window: conditional builder, command palette, on-use gear and spell/item search.
+## Author: You
+## Version: 1.0.0
+## SavedVariables: BetterMacrosDB
+## IconTexture: Interface\AddOns\BetterMacros\icon
+## AddonCompartmentFunc: BetterMacros_OnAddonCompartmentClick
+
+Theme.lua
+Keywords.lua
+Widgets.lua
+Core.lua
+Insert.lua
+IconPicker.lua
+Gear.lua
+Search.lua
+Builder.lua
+Commands.lua
+MainFrame.lua

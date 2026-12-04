@@ -1,0 +1,5 @@
+<Bindings>
+    <Binding name="BETTERMACROS_TOGGLE" header="BETTERMACROS" category="ADDONS">
+        BetterMacros_Toggle()
+    </Binding>
+</Bindings>
