@@ -437,12 +437,8 @@ local function Build()
     tinsert(UISpecialFrames, "BetterMacrosFrame")
 
     -- Title bar -----------------------------------------------------------
-    local logo = f:CreateTexture(nil, "ARTWORK")
-    logo:SetSize(22, 22)
-    logo:SetPoint("TOPLEFT", 10, -6)
-    logo:SetTexture(ns.ICON)
     local title = ns.Text(f, "GameFontNormalLarge", "Better Macros")
-    title:SetPoint("LEFT", logo, "RIGHT", 6, 0)
+    title:SetPoint("TOPLEFT", 12, -10)
     local ver = ns.Text(f, "GameFontDisableSmall", "v" .. ns.VERSION)
     ver:SetPoint("BOTTOMLEFT", title, "BOTTOMRIGHT", 6, 1)
 

@@ -4,8 +4,6 @@ ns.ADDON = ADDON
 ns.VERSION = (C_AddOns and C_AddOns.GetAddOnMetadata and C_AddOns.GetAddOnMetadata(ADDON, "Version")) or "1.0.0"
 ns.DYNAMIC_ICON = 134400 -- INV_Misc_QuestionMark: lets #showtooltip pick the icon
 ns.MAX_LEN = 255
-ns.ICON = "Interface\\AddOns\\" .. ADDON .. "\\icon"
-
 local DEFAULTS = {
     replaceBlizzard = true,
     rightTab = "builder",
